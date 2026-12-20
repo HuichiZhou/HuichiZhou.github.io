@@ -7,7 +7,7 @@
         "scholar_id": "HE397vMXCloC",
         "title": "Memento-Skills: Let Agents Design Agents",
         "authors": "Huichi Zhou, Siyuan Guo, Anjie Liu, Zhongwei Yu, Ziqin Gong, Bowen Zhao, Zhixun Chen, Menglong Zhang, Yihang Chen, Jinsong Li, Runyu Yang, Qiangbin Liu, Xinlei Yu, Jianmin Zhou, Na Wang, Chunyang Sun, Jun Wang",
-        "venue": "arXiv 2026/3",
+        "venue": "arXiv 2026",
         "type": "Preprint",
         "year": 2026,
         "links": [
@@ -23,10 +23,44 @@
         "github_repo": "Memento-Teams/Memento-Skills"
       },
       {
+        "scholar_id": "0KyAp5RtaNEC",
+        "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+        "authors": "Xinyu Ye, Kaiwen Xiong, Haoqin Tu, Siwei Han, Haonian Ji, Junlin Chen, Meng Chen, Jianwen Chen, Shi Qiu, Wenhao Zheng, Zhaoyang Wang, Huichi Zhou, Sicong Jiang, Haoting Zhang, Jiaqi Liu, Xingbo Du, Yanqing Liu, Nuo Yi, Peng Xia, Xiaoke Huang, Lei Cai, Fang Wu, Zijun Wang, Juncheng Wu, Siyu Lin, Yixuan Wang, Yiyang Zhou, Brian R. Bartoldson, Mingyu Chen, Sasha Cui, Haoyue Dai, Daize Dong, Jiawen Du, Zhenbang Du, Ansel Kaplan Erol, Shicheng Fan, Yangzhenyu Gao, Yifeng Guan, Qijun Han, Yuwei Han, Jinghai He, Thorben Jansen, Nanshan Jia, Yingxin Jia, Yanqiong Jiang, Bhavya Kailkhura, Chenxin Li, Hangqi Li, Jiahan Li, Kaican Li, Shangzhe Li, Yiyao Li, Yuchen Li, Zhi Li, Zhixu Li, Zhongzhi Li, Zongxia Li, Yuanze Lin, Yue Liu, Zhiwei Liu, Mengyao Lu, Yifan Lu, Nanqing Luo, Satya Sai Srinath Namburi GNVV, Junzhi Ning, Peizhi Niu, Mika Okamoto, Shu Pu, Tianhao Qi, Sucheng Ren, Chandan Singh, Haoran Sun, Jiankai Sun, Yehui Tang, Bo Wang, Chao Wang, Feng Wang, Jiayu Wang, Kangrui Wang, Tianfu Wang, Yuhan Wang, Dongxia Wu, Huaijin Wu, Xiyang Wu, Renqiu Xia, Zhiqiu Xia, Weihang Xiao, Hao Xiong, Xinyu Yang, Yaolong Yu, Long Yuan, Kaide Zeng, Congyu Zhang, Rongzhi Zhang, Tiezheng Zhang, Yuhui Zhang, Zhixian Zhang, Zongzheng Zhang, Bingchen Zhao, Haoyu Zhao, Yusheng Zhao, Jie Zhu, Rojin Ziaei, Meng Fang, Jingshen Wang, Zilong Zheng, Yu An, Hector Liu, Jiawei Zhou, Yuejiang Liu, Weitong Zhang, Xiao Wang, Ying Wei, Yao Lu, Tong Xie, Sheng Wang, Dongruo Zhou, Ningyu Zhang, Jiaheng Zhang, Manling Li, Linjie Li, Zhen-Yu Zhang, Calvin Xiao, Huan-ang Gao, Patrick Diamond, Jianqing Fan, Peter Glynn, Yun Li, Tengyu Ma, Yejin Choi, David Pennock, Jun Wang, Lei Xing, Alan Yuille, James Zou, Chaithanya Bandi, Vincent Sunn Chen, Steven Dillmann, Zhen Dong, Yuyin Zhou, Junchi Yan, Hongyi Wang, Linjun Zhang, Zeyu Zheng, Cihang Xie, Huaxiu Yao",
+        "venue": "arXiv 2026",
+        "type": "Preprint",
+        "year": 2026,
+        "links": [
+          {
+            "label": "Project",
+            "url": "https://rsi-exam.ai"
+          },
+          {
+            "label": "Paper",
+            "url": "https://arxiv.org/abs/2612.12838"
+          }
+        ],
+        "github_repo": null
+      },
+      {
+        "scholar_id": "-_dYPAW6P2MC",
+        "title": "Continual Learning Exam: Benchmarking Long-Horizon RSI and Experiential Learning in LLM Agents",
+        "authors": "Haoyu Zhao, Sitian Tu, Yuxuan Huang, Huichi Zhou, Zhangyue Yin, Jiahao Huang, Jingyuan Xu, Tianmiao Shi, Jin Shi, Nianxi Zhang, Yangmiao Zhang, Zhuolang Chan, Huiyan Hu, Chenchao Sheng, Yaqing Luo, Yue Chen, Huaxiu Yao, Meng Fang, Jun Wang",
+        "venue": "arXiv 2026",
+        "type": "Preprint",
+        "year": 2026,
+        "links": [
+          {
+            "label": "Paper",
+            "url": "https://arxiv.org/abs/2610.33956"
+          }
+        ],
+        "github_repo": null
+      },
+      {
         "scholar_id": "SdhP9T11ey4C",
         "title": "Tame: A trustworthy test-time evolution of agent memory with systematic benchmarking",
         "authors": "Yu Cheng, Yongkang Hu, Jiuan Zhou, Yushuo Zhang, Yihang Chen, Huichi Zhou, Mingang Chen, Zhizhong Zhang, Kun Shao, Yuan Xie, Zhaoxia Yin",
-        "venue": "EMNLP",
+        "venue": "EMNLP 2026",
         "type": "Conference",
         "year": 2026,
         "links": [
@@ -41,7 +75,7 @@
         "scholar_id": "uLbwQdceFCQC",
         "title": "EvoArena: Tracking Memory Evolution for Robust LLM Agents in Dynamic Environments",
         "authors": "Jundong Xu, Qingchuan Li, Jiaying Wu, Yihuai Lan, Shuyue Stella Li, Huichi Zhou, Bowen Jiang, Lei Wang, Jun Wang, Anh Tuan Luu, Caiming Xiong, Hae Won Park, Bryan Hooi, Zhiyuan Hu",
-        "venue": "arXiv",
+        "venue": "arXiv 2026",
         "type": "Preprint",
         "year": 2026,
         "links": [
@@ -56,7 +90,7 @@
         "scholar_id": "4fKUyHm3Qg0C",
         "title": "Memento: Fine-tuning LLM Agents without Fine-tuning LLMs",
         "authors": "Huichi Zhou, Yihang Chen, Siyuan Guo, Xue Yan, Kin Hei Lee, Zihan Wang, Ka Yiu Lee, Guchun Zhang, Kun Shao, Linyi Yang, Jun Wang",
-        "venue": "arXiv 2025/8",
+        "venue": "arXiv 2025",
         "type": "Preprint",
         "year": 2025,
         "links": [
@@ -81,7 +115,7 @@
         "scholar_id": "WA5NYHcadZ8C",
         "title": "Musical Score Understanding Benchmark: Evaluating Large Language Models' Comprehension of Complete Musical Scores",
         "authors": "Congren Dai, Yue Yang, Krinos Li, Huichi Zhou, Shijie Liang, Zhang Bo, Enyang Liu, Ge Jin, Hongran An, Haosen Zhang, Peiyuan Jing, KinHei Lee, Zhenxuan Zhang, Xiaobing Li, Maosong Sun",
-        "venue": "ACL 2026 - The 64th Annual Meeting of the Association for Computational Linguistics",
+        "venue": "ACL 2026",
         "type": "Conference",
         "year": 2026,
         "links": [
@@ -126,7 +160,7 @@
         "scholar_id": "ye4kPcJQO24C",
         "title": "ProMMSearchAgent: A Generalizable Multimodal Search Agent Trained with Process-Oriented Rewards",
         "authors": "Wentao Yan, Shengqin Wang, Huichi Zhou, Yihang Chen, Kun Shao, Yuan Xie, Zhizhong Zhang",
-        "venue": "arXiv",
+        "venue": "arXiv 2026",
         "type": "Preprint",
         "year": 2026,
         "links": [
@@ -141,7 +175,7 @@
         "scholar_id": "tzM49s52ZIMC",
         "title": "HarnessPAI: An evolving harness for physical AI",
         "authors": "Xin Wang, Wenhao Wu, Menghao Zhang, Zhi Wang, Kun Shao, Jian Luan, Yang Li, Qing Li, Shangding Gu, Huichi Zhou, Shuqing Shi, Fei Ni, Shuo Lu, Weicheng Meng, Kang Li, Jin Wu, Kang Zhao, Shangmin Guo, Gen Li, Yongqiang Tang, Zhizhong Zhang, Yuan Xie, Heng Qu",
-        "venue": "arXiv",
+        "venue": "arXiv 2026",
         "type": "Preprint",
         "year": 2026,
         "links": [
@@ -156,7 +190,7 @@
         "scholar_id": "9vf0nzSNQJEC",
         "title": "Infoseeker: A scalable hierarchical parallel agent framework for web information seeking",
         "authors": "Ka Yiu Lee, Yuxuan Huang, Zhiyuan He, Huichi Zhou, Weilin Luo, Kun Shao, Meng Fang, Jun Wang",
-        "venue": "arXiv",
+        "venue": "arXiv 2026",
         "type": "Preprint",
         "year": 2026,
         "links": [
@@ -171,7 +205,7 @@
         "scholar_id": "JoZmwDi-zQgC",
         "title": "DR-MMSearchAgent: Deepening Reasoning in Multimodal Search Agents",
         "authors": "Shengqin Wang, Wentao Yan, Huichi Zhou, Yihang Chen, Kun Shao, Zhizhong Zhang, Yuan Xie",
-        "venue": "ICML",
+        "venue": "ICML 2026",
         "type": "Conference",
         "year": 2026,
         "links": [
@@ -186,7 +220,7 @@
         "scholar_id": "eq2jaN3J8jMC",
         "title": "Web2BigTable: A Bi-Level Multi-Agent LLM System for Internet-Scale Information Search and Extraction",
         "authors": "Yuxuan Huang, Yihang Chen, Zhiyuan He, Yuxiang Chen, Ka Yiu Lee, Huichi Zhou, Weilin Luo, Meng Fang, Jun Wang",
-        "venue": "arXiv",
+        "venue": "arXiv 2026",
         "type": "Preprint",
         "year": 2026,
         "links": [
@@ -220,7 +254,7 @@
         "scholar_id": "1yQoGdGgb4wC",
         "title": "Deep research agents: A systematic examination and roadmap",
         "authors": "Yuxuan Huang, Yihang Chen, Haozheng Zhang, Kang Li, Huichi Zhou, Meng Fang, Linyi Yang, Xiaoguang Li, Lifeng Shang, Songcen Xu, Jianye Hao, Kun Shao, Jun Wang",
-        "venue": "arXiv",
+        "venue": "arXiv 2025",
         "type": "Preprint",
         "year": 2025,
         "links": [
@@ -235,7 +269,7 @@
         "scholar_id": "WqliGbK-hY8C",
         "title": "Univa: Universal video agent towards open-source next-generation video generalist",
         "authors": "Zhengyang Liang, Daoan Zhang, Huichi Zhou, Rui Huang, Bobo Li, Yuechen Zhang, Shengqiong Wu, Xiaohan Wang, Jiebo Luo, Lizi Liao, Hao Fei",
-        "venue": "arXiv",
+        "venue": "arXiv 2025",
         "type": "Preprint",
         "year": 2025,
         "links": [
@@ -250,7 +284,7 @@
         "scholar_id": "WbkHhVStYXYC",
         "title": "Verigui: Verifiable long-chain gui dataset",
         "authors": "Shunyu Liu, Minghao Liu, Huichi Zhou, Zhenyu Cui, Yang Zhou, Yuhao Zhou, Wendong Fan, Ge Zhang, Jiajun Shi, Weihao Xuan, Jiaxing Huang, Shuang Luo, Fang Wu, Heli Qi, Qingcheng Zeng, Ziqi Ren, Jialiang Gao, Jindi Lv, Junjie Wang, Aosong Feng, Heng Zhou, Wangchunshu Zhou, Zhenfei Yin, Wenlong Zhang, Guohao Li, Wenhao Yu, Irene Li, Lei Ma, Lei Bai, Qunshu Lin, Mingli Song, Dacheng Tao",
-        "venue": "arXiv",
+        "venue": "arXiv 2025",
         "type": "Preprint",
         "year": 2025,
         "links": [
@@ -265,7 +299,7 @@
         "scholar_id": "1qzjygNMrQYC",
         "title": "EfficientLLM: Efficiency in Large Language Models",
         "authors": "Zhengqing Yuan, Weixiang Sun, Yixin Liu, Huichi Zhou, Rong Zhou, Yiyang Li, Zheyuan Zhang, Wei Song, Yue Huang, Haolong Jia, Keerthiram Murugesan, Yu Wang, Lifang He, Jianfeng Gao, Lichao Sun, Yanfang Ye",
-        "venue": "arXiv",
+        "venue": "arXiv 2025",
         "type": "Preprint",
         "year": 2025,
         "links": [
@@ -305,7 +339,7 @@
         "scholar_id": "LjlpjdlvIbIC",
         "title": "Unleashing Video Language Models for Fine-grained HRCT Report Generation",
         "authors": "Yingying Fang*, Huichi Zhou*, KinHei Lee*, Yijia Wang, Zhenxuan Zhang, Jiahao Huang, Guang Yang",
-        "venue": "MICCAI",
+        "venue": "MICCAI 2026",
         "type": "Conference",
         "year": 2026,
         "links": [
@@ -320,7 +354,7 @@
         "scholar_id": "2KloaMYe4IUC",
         "title": "A self-learning scientific agent for X-ray diffraction",
         "authors": "Bin Cao, Huichi Zhou, Runyu Yang, Jingsong Li, Shuchen Sun, Yan Song, Hanyu Gao, Zhongwei Yu, Tong-Yi Zhang, Jun Wang",
-        "venue": "arXiv",
+        "venue": "arXiv 2026",
         "type": "Preprint",
         "year": 2026,
         "links": [
@@ -332,10 +366,25 @@
         "github_repo": null
       },
       {
+        "scholar_id": "uJ-U7cs_P_0C",
+        "title": "Large Discovery Models: Empirically-grounded Model-Based Open-Ended Search",
+        "authors": "Zhongwei Yu, Yan Song, Xue Yan, Anjie Liu, Xingyu Lu, Yihang Chen, Huichi Zhou, Siyuan Guo, Luoyang Sun, Sihan Chen, Xiangning Yu, Jun Wang",
+        "venue": "arXiv 2026",
+        "type": "Preprint",
+        "year": 2026,
+        "links": [
+          {
+            "label": "Paper",
+            "url": "https://arxiv.org/abs/2608.15669"
+          }
+        ],
+        "github_repo": null
+      },
+      {
         "scholar_id": "zA6iFVUQeVQC",
         "title": "Revisiting Medical Image Retrieval via Knowledge Consolidation",
         "authors": "Yang Nan, Huichi Zhou, Xiaodan Xing, Giorgos Papanastasiou, Lei Zhu, Zhifan Gao, Alejandro F. Frangi, Guang Yang",
-        "venue": "Medical Image Analysis (Impact Factor: 10.7)",
+        "venue": "Medical Image Analysis, 2025 (IF 10.7)",
         "type": "Journal",
         "year": 2025,
         "links": [
@@ -350,9 +399,9 @@
         "scholar_id": "XiSMed-E-HIC",
         "title": "GEMA-Score: Granular Explainable Multi-Agent Score for Radiology Report Evaluation",
         "authors": "Zhenxuan Zhang, Kinhei Lee, Weihang Deng, Huichi Zhou, Zihao Jin, Jiahao Huang, Zhifan Gao, Dominic C Marshall, Yingying Fang, Guang Yang",
-        "venue": "AAAI 2026 - The Fortieth AAAI Conference on Artificial Intelligence",
+        "venue": "AAAI 2026",
         "type": "Conference",
-        "year": 2025,
+        "year": 2026,
         "links": [],
         "github_repo": null
       },
@@ -360,7 +409,7 @@
         "scholar_id": "dshw04ExmUIC",
         "title": "Reason Like a Radiologist: Chain-of-Thought and Reinforcement Learning for Verifiable Report Generation",
         "authors": "Peiyuan Jing, Kinhei Lee, Zhenxuan Zhang, Huichi Zhou, Zhengqing Yuan, Zhifan Gao, Lei Zhu, Giorgos Papanastasiou, Yingying Fang, Guang Yang",
-        "venue": "Medical Image Analysis (Impact Factor: 10.7)",
+        "venue": "Medical Image Analysis, 2025 (IF 10.7)",
         "type": "Journal",
         "year": 2025,
         "links": [
@@ -375,7 +424,7 @@
         "scholar_id": "k_IJM867U9cC",
         "title": "Beyond the Hype: A Dispassionate Look at Vision-Language Models in Medical Scenario",
         "authors": "Yang Nan*, Huichi Zhou*, Xiaodan Xing, Guang Yang",
-        "venue": "IEEE TNNLS (Impact Factor: 10.2)",
+        "venue": "IEEE TNNLS, 2024 (IF 10.2)",
         "type": "Journal",
         "year": 2024,
         "links": [
@@ -396,7 +445,7 @@
         "scholar_id": "Mojj43d5GZwC",
         "title": "How Adversarial Environments Mislead Agentic AI?",
         "authors": "Zhonghao Zhan, Huichi Zhou, Zhenhao Li, Peiyuan Jing, Krinos Li, Hamed Haddadi",
-        "venue": "ACL 2026 Findings - The 64th Annual Meeting of the Association for Computational Linguistics",
+        "venue": "ACL 2026 Findings",
         "type": "Conference",
         "year": 2026,
         "links": [
@@ -423,12 +472,27 @@
         "github_repo": null
       },
       {
+        "scholar_id": "uc_IGeMz5qoC",
+        "title": "AEP: Towards Trustworthy Agent Communication, Networking, and Collaboration",
+        "authors": "Yuhao Wang, Shengfang Zhai, Xinyu Zhou, Guanghao Jin, Wenjie Qu, Huichi Zhou, Hao Liu, Jiaheng Zhang, Jun Wang, Linyi Yang",
+        "venue": "arXiv 2026",
+        "type": "Preprint",
+        "year": 2026,
+        "links": [
+          {
+            "label": "Paper",
+            "url": "https://arxiv.org/abs/2611.29598"
+          }
+        ],
+        "github_repo": null
+      },
+      {
         "scholar_id": "RGFaLdJalmkC",
         "title": "TrustRAG: Enhancing Robustness and Trustworthiness in RAG",
         "authors": "Huichi Zhou*, Kin-Hei Lee*, Zhonghao Zhan*, Yue Chen, Zhenhao Li, Zhaoyang Wang, Hamed Haddadi, Emine Yilmaz",
-        "venue": "AAAI 2026 Workshop on Trust and Control in Agentic AI (TrustAgent)",
+        "venue": "AAAI 2026 Workshop (TrustAgent)",
         "type": "Workshop",
-        "year": 2025,
+        "year": 2026,
         "links": [
           {
             "label": "Project",
@@ -449,7 +513,7 @@
         "scholar_id": "sSrBHYA8nusC",
         "title": "Reliable and Responsible Foundation Models",
         "authors": "Xinyu Yang, Junlin Han, Rishi Bommasani, Jinqi Luo, Wenjie Qu, Wangchunshu Zhou, Adel Bibi, Xiyao Wang, Jaehong Yoon, Elias Stengel-Eskin, Shengbang Tong, Lingfeng Shen, Rafael Rafailov, Runjia Li, Zhaoyang Wang, Yiyang Zhou, Chenhang Cui, Yu Wang, Wenhao Zheng, Huichi Zhou, Jindong Gu, Zhaorun Chen, Peng Xia, Tony Lee, Thomas P Zollo, Vikash Sehwag, Jixuan Leng, Jiuhai Chen, Yuxin Wen, Huan Zhang, Zhun Deng, Linjun Zhang, Pavel Izmailov, Pang Wei Koh, Yulia Tsvetkov, Andrew Gordon Wilson, Jiaheng Zhang, James Zou, Cihang Xie, Hao Wang, Philip Torr, Julian McAuley, David Alvarez-Melis, Florian Tramèr, Kaidi Xu, Suman Jana, Chris Callison-Burch, Rene Vidal, Filippos Kokkinos, Mohit Bansal, Beidi Chen, Huaxiu Yao",
-        "venue": "TMLR 2025 - Transactions on Machine Learning Research",
+        "venue": "TMLR 2025",
         "type": "Journal",
         "year": 2025,
         "links": [
@@ -513,7 +577,7 @@
         "scholar_id": "35N4QoGY0k4C",
         "title": "Verifiable Format Control for Large Language Model Generations",
         "authors": "Zhaoyang Wang*, Jinqi Jiang*, Huichi Zhou*, Wenhao Zheng, Xuchao Zhang, Chetan Bansal, Huaxiu Yao",
-        "venue": "NAACL",
+        "venue": "NAACL 2025 Findings",
         "type": "Conference",
         "year": 2025,
         "links": [
@@ -528,8 +592,8 @@
         "scholar_id": "pyW8ca7W8N0C",
         "title": "Evaluate-and-Purify: Fortifying Code Language Models Against Adversarial Attacks Using LLM-as-a-Judge",
         "authors": "Wenhan Mu, Ling Xu, Shuren Pei, Le Mi, Huichi Zhou",
-        "venue": "ICIC Oral",
-        "type": "Conference",
+        "venue": "ICIC 2025 Oral",
+        "type": "Oral",
         "year": 2025,
         "links": [
           {

@@ -2,15 +2,15 @@
   "profile_id": "1IJyxpUAAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en",
   "source": "Google Scholar",
-  "updated_at": "2026-12-20T16:10:52.003190+00:00",
+  "updated_at": "2026-12-21T15:25:53.019155+00:00",
   "metrics": {
-    "citations": 1950,
+    "citations": 1963,
     "h_index": 17,
     "i10_index": 24
   },
   "publications": {
     "NaGl4SEjCO4C": {
-      "citations": 654,
+      "citations": 658,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=6962079740663458368,10073915427809388856",
       "scholar_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en&view_op=view_citation&citation_for_view=1IJyxpUAAAAJ:NaGl4SEjCO4C",
       "title": "Mllm-as-a-judge: Assessing multimodal llm-as-a-judge with vision-language benchmark",
@@ -26,7 +26,7 @@
       "year": "2025"
     },
     "4fKUyHm3Qg0C": {
-      "citations": 218,
+      "citations": 219,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=4261672672817894904,7610362148927802502,2103429459148106559,16675377219751685925,3069094403974701058",
       "scholar_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en&view_op=view_citation&citation_for_view=1IJyxpUAAAAJ:4fKUyHm3Qg0C",
       "title": "Memento: Fine-tuning llm agents without fine-tuning llms",
@@ -50,7 +50,7 @@
       "year": "2025"
     },
     "HE397vMXCloC": {
-      "citations": 108,
+      "citations": 109,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=16214227508067714820,10822336597868365225,15145044323109063110",
       "scholar_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en&view_op=view_citation&citation_for_view=1IJyxpUAAAAJ:HE397vMXCloC",
       "title": "Memento-Skills: Let Agents Design Agents",
@@ -90,7 +90,7 @@
       "year": "2025"
     },
     "35N4QoGY0k4C": {
-      "citations": 27,
+      "citations": 28,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=3499968636370328121",
       "scholar_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en&view_op=view_citation&citation_for_view=1IJyxpUAAAAJ:35N4QoGY0k4C",
       "title": "Verifiable Format Control for Large Language Model Generations",
@@ -113,14 +113,6 @@
       "venue": "IEEE Transactions on Neural Networks and Learning Systems",
       "year": "2024"
     },
-    "sSrBHYA8nusC": {
-      "citations": 19,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=7815360407052441390,10650521817796671607",
-      "scholar_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en&view_op=view_citation&citation_for_view=1IJyxpUAAAAJ:sSrBHYA8nusC",
-      "title": "Reliable and Responsible Foundation Models",
-      "venue": "TMLR",
-      "year": "2025"
-    },
     "WbkHhVStYXYC": {
       "citations": 19,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=16012453814857116134,1317334662232891403,6711589050994050729",
@@ -136,6 +128,14 @@
       "title": "LogicReward: Incentivizing LLM Reasoning via Step-Wise Logical Supervision",
       "venue": "ICLR",
       "year": "2026"
+    },
+    "sSrBHYA8nusC": {
+      "citations": 18,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=7815360407052441390,10650521817796671607",
+      "scholar_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en&view_op=view_citation&citation_for_view=1IJyxpUAAAAJ:sSrBHYA8nusC",
+      "title": "Reliable and Responsible Foundation Models",
+      "venue": "TMLR",
+      "year": "2025"
     },
     "1qzjygNMrQYC": {
       "citations": 18,
@@ -169,6 +169,14 @@
       "venue": "arXiv",
       "year": "2026"
     },
+    "UxriW0iASnsC": {
+      "citations": 12,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=17761155838147610970,1167752877936760484",
+      "scholar_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en&view_op=view_citation&citation_for_view=1IJyxpUAAAAJ:UxriW0iASnsC",
+      "title": "Poster: Enhancing GNN Robustness for Network Intrusion Detection via Agent-based Analysis",
+      "venue": "EuroS&P Poster",
+      "year": "2025"
+    },
     "zA6iFVUQeVQC": {
       "citations": 12,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=10469316953640472810",
@@ -177,16 +185,8 @@
       "venue": "Medical Image Analysis",
       "year": "2025"
     },
-    "UxriW0iASnsC": {
-      "citations": 11,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=17761155838147610970,1167752877936760484",
-      "scholar_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en&view_op=view_citation&citation_for_view=1IJyxpUAAAAJ:UxriW0iASnsC",
-      "title": "Poster: Enhancing GNN Robustness for Network Intrusion Detection via Agent-based Analysis",
-      "venue": "EuroS&P Poster",
-      "year": "2025"
-    },
     "ye4kPcJQO24C": {
-      "citations": 10,
+      "citations": 11,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=17547278153966761166",
       "scholar_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en&view_op=view_citation&citation_for_view=1IJyxpUAAAAJ:ye4kPcJQO24C",
       "title": "ProMMSearchAgent: A Generalizable Multimodal Search Agent Trained with Process-Oriented Rewards",
@@ -194,7 +194,7 @@
       "year": "2026"
     },
     "fPk4N6BV_jEC": {
-      "citations": 10,
+      "citations": 11,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=17697967615947889442,7835525719488006578",
       "scholar_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en&view_op=view_citation&citation_for_view=1IJyxpUAAAAJ:fPk4N6BV_jEC",
       "title": "DiffuseDef: Improved Robustness to Adversarial Attacks",
@@ -240,6 +240,13 @@
       "venue": "ICIC Oral",
       "year": "2025"
     },
+    "XD-gHx7UXLsC": {
+      "title": "RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments",
+      "citations": 5,
+      "scholar_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en&view_op=view_citation&citation_for_view=1IJyxpUAAAAJ:XD-gHx7UXLsC",
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=10801289754621061888",
+      "year": "2026"
+    },
     "fEOibwPWpKIC": {
       "title": "WorldMirror: Agentic Real-to-Sim Generation of Interactive Worlds from In-the-Wild Robot Demonstrations",
       "citations": 5,
@@ -277,18 +284,26 @@
       "venue": "arXiv",
       "year": "2026"
     },
-    "XD-gHx7UXLsC": {
-      "title": "RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments",
-      "citations": 3,
-      "scholar_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en&view_op=view_citation&citation_for_view=1IJyxpUAAAAJ:XD-gHx7UXLsC",
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=10801289754621061888",
-      "year": "2026"
-    },
     "uJ-U7cs_P_0C": {
       "title": "Large Discovery Models: Empirically-grounded Model-Based Open-Ended Search",
       "citations": 3,
       "scholar_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en&view_op=view_citation&citation_for_view=1IJyxpUAAAAJ:uJ-U7cs_P_0C",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=16797305088329658473",
+      "year": "2026"
+    },
+    "LjlpjdlvIbIC": {
+      "citations": 3,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=14824552304973419757",
+      "scholar_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en&view_op=view_citation&citation_for_view=1IJyxpUAAAAJ:LjlpjdlvIbIC",
+      "title": "Unleashing Video Language Models for Fine-grained HRCT Report Generation",
+      "venue": "MICCAI",
+      "year": "2026"
+    },
+    "epqYDVWIO7EC": {
+      "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+      "citations": 2,
+      "scholar_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en&view_op=view_citation&citation_for_view=1IJyxpUAAAAJ:epqYDVWIO7EC",
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=16628524459112818023",
       "year": "2026"
     },
     "2KloaMYe4IUC": {
@@ -297,14 +312,6 @@
       "scholar_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en&view_op=view_citation&citation_for_view=1IJyxpUAAAAJ:2KloaMYe4IUC",
       "title": "A self-learning scientific agent for X-ray diffraction",
       "venue": "arXiv",
-      "year": "2026"
-    },
-    "LjlpjdlvIbIC": {
-      "citations": 2,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=14824552304973419757",
-      "scholar_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en&view_op=view_citation&citation_for_view=1IJyxpUAAAAJ:LjlpjdlvIbIC",
-      "title": "Unleashing Video Language Models for Fine-grained HRCT Report Generation",
-      "venue": "MICCAI",
       "year": "2026"
     },
     "eq2jaN3J8jMC": {
@@ -321,13 +328,6 @@
       "scholar_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en&view_op=view_citation&citation_for_view=1IJyxpUAAAAJ:JoZmwDi-zQgC",
       "title": "DR-MMSearchAgent: Deepening Reasoning in Multimodal Search Agents",
       "venue": "ICML",
-      "year": "2026"
-    },
-    "epqYDVWIO7EC": {
-      "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
-      "citations": 1,
-      "scholar_url": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en&view_op=view_citation&citation_for_view=1IJyxpUAAAAJ:epqYDVWIO7EC",
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=16628524459112818023",
       "year": "2026"
     },
     "uc_IGeMz5qoC": {

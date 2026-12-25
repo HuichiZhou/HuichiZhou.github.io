@@ -1,0 +1,363 @@
+{
+  "author_id": "A5113392994",
+  "author_url": "https://openalex.org/A5113392994",
+  "source": "OpenAlex",
+  "updated_at": "2026-12-25T18:48:18.480812+00:00",
+  "years": [
+    2024,
+    2025,
+    2026
+  ],
+  "publications": {
+    "HE397vMXCloC": {
+      "openalex_id": "W7139965967",
+      "openalex_url": "https://openalex.org/W7139965967",
+      "citations": 119,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 1,
+        "2026": 118
+      }
+    },
+    "0KyAp5RtaNEC": {
+      "openalex_id": "W7249488504",
+      "openalex_url": "https://openalex.org/W7249488504",
+      "citations": 5,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 5
+      }
+    },
+    "-_dYPAW6P2MC": {
+      "openalex_id": "W7223993642",
+      "openalex_url": "https://openalex.org/W7223993642",
+      "citations": 4,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 4
+      }
+    },
+    "SdhP9T11ey4C": {
+      "openalex_id": "W7127623765",
+      "openalex_url": "https://openalex.org/W7127623765",
+      "citations": 18,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 18
+      }
+    },
+    "uLbwQdceFCQC": {
+      "openalex_id": "W7164500070",
+      "openalex_url": "https://openalex.org/W7164500070",
+      "citations": 23,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 23
+      }
+    },
+    "WA5NYHcadZ8C": {
+      "openalex_id": "W4416777789",
+      "openalex_url": "https://openalex.org/W4416777789",
+      "citations": 12,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 12
+      }
+    },
+    "kRWSkSYxWN8C": {
+      "openalex_id": "W7117151827",
+      "openalex_url": "https://openalex.org/W7117151827",
+      "citations": 15,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 15
+      }
+    },
+    "BrmTIyaxlBUC": {
+      "openalex_id": "W7134832180",
+      "openalex_url": "https://openalex.org/W7134832180",
+      "citations": 3,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 3
+      }
+    },
+    "ye4kPcJQO24C": {
+      "openalex_id": "W7155358945",
+      "openalex_url": "https://openalex.org/W7155358945",
+      "citations": 7,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 7
+      }
+    },
+    "tzM49s52ZIMC": {
+      "openalex_id": "W7214295382",
+      "openalex_url": "https://openalex.org/W7214295382",
+      "citations": 43,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 43
+      }
+    },
+    "9vf0nzSNQJEC": {
+      "openalex_id": "W7151056102",
+      "openalex_url": "https://openalex.org/W7151056102",
+      "citations": 7,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 7
+      }
+    },
+    "JoZmwDi-zQgC": {
+      "openalex_id": "W7155219490",
+      "openalex_url": "https://openalex.org/W7155219490",
+      "citations": 1,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 1
+      }
+    },
+    "eq2jaN3J8jMC": {
+      "openalex_id": "W7159655438",
+      "openalex_url": "https://openalex.org/W7159655438",
+      "citations": 3,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 3
+      }
+    },
+    "3s1wT3WcHBgC": {
+      "openalex_id": "W4399794564",
+      "openalex_url": "https://openalex.org/W4399794564",
+      "citations": 120,
+      "counts_by_year": {
+        "2024": 13,
+        "2025": 45,
+        "2026": 62
+      }
+    },
+    "WqliGbK-hY8C": {
+      "openalex_id": "W4416191636",
+      "openalex_url": "https://openalex.org/W4416191636",
+      "citations": 37,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 37
+      }
+    },
+    "1qzjygNMrQYC": {
+      "openalex_id": "W4415020574",
+      "openalex_url": "https://openalex.org/W4415020574",
+      "citations": 24,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 3,
+        "2026": 21
+      }
+    },
+    "NaGl4SEjCO4C": {
+      "openalex_id": "W4391673253",
+      "openalex_url": "https://openalex.org/W4391673253",
+      "citations": 639,
+      "counts_by_year": {
+        "2024": 24,
+        "2025": 189,
+        "2026": 426
+      }
+    },
+    "LjlpjdlvIbIC": {
+      "openalex_id": "W7136308950",
+      "openalex_url": "https://openalex.org/W7136308950",
+      "citations": 4,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 4
+      }
+    },
+    "2KloaMYe4IUC": {
+      "openalex_id": "W7221058731",
+      "openalex_url": "https://openalex.org/W7221058731",
+      "citations": 4,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 4
+      }
+    },
+    "uJ-U7cs_P_0C": {
+      "openalex_id": "W7203697646",
+      "openalex_url": "https://openalex.org/W7203697646",
+      "citations": 5,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 5
+      }
+    },
+    "zA6iFVUQeVQC": {
+      "openalex_id": "W4408741960",
+      "openalex_url": "https://openalex.org/W4408741960",
+      "citations": 15,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 3,
+        "2026": 12
+      }
+    },
+    "XiSMed-E-HIC": {
+      "openalex_id": "W7138298043",
+      "openalex_url": "https://openalex.org/W7138298043",
+      "citations": 6,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 6
+      }
+    },
+    "dshw04ExmUIC": {
+      "openalex_id": "W4417259224",
+      "openalex_url": "https://openalex.org/W4417259224",
+      "citations": 31,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 4,
+        "2026": 27
+      }
+    },
+    "k_IJM867U9cC": {
+      "openalex_id": "W4409761740",
+      "openalex_url": "https://openalex.org/W4409761740",
+      "citations": 21,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 12,
+        "2026": 9
+      }
+    },
+    "Mojj43d5GZwC": {
+      "openalex_id": "W7166889012",
+      "openalex_url": "https://openalex.org/W7166889012",
+      "citations": 11,
+      "counts_by_year": {
+        "2024": 1,
+        "2025": 0,
+        "2026": 10
+      }
+    },
+    "D_sINldO8mEC": {
+      "openalex_id": "W4415337452",
+      "openalex_url": "https://openalex.org/W4415337452",
+      "citations": 7,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 1,
+        "2026": 6
+      }
+    },
+    "uc_IGeMz5qoC": {
+      "openalex_id": "W7239369551",
+      "openalex_url": "https://openalex.org/W7239369551",
+      "citations": 0,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
+      }
+    },
+    "RGFaLdJalmkC": {
+      "openalex_id": "W4406032661",
+      "openalex_url": "https://openalex.org/W4406032661",
+      "citations": 135,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 41,
+        "2026": 93
+      }
+    },
+    "sSrBHYA8nusC": {
+      "openalex_id": "W7128468981",
+      "openalex_url": "https://openalex.org/W7128468981",
+      "citations": 7,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 7
+      }
+    },
+    "fPk4N6BV_jEC": {
+      "openalex_id": "W4412945499",
+      "openalex_url": "https://openalex.org/W4412945499",
+      "citations": 7,
+      "counts_by_year": {
+        "2024": 1,
+        "2025": 0,
+        "2026": 6
+      }
+    },
+    "UxriW0iASnsC": {
+      "openalex_id": "W4415181461",
+      "openalex_url": "https://openalex.org/W4415181461",
+      "citations": 2,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 2
+      }
+    },
+    "V3AGJWp-ZtQC": {
+      "openalex_id": "W4409157937",
+      "openalex_url": "https://openalex.org/W4409157937",
+      "citations": 62,
+      "counts_by_year": {
+        "2024": 1,
+        "2025": 26,
+        "2026": 35
+      }
+    },
+    "35N4QoGY0k4C": {
+      "openalex_id": "W4411113123",
+      "openalex_url": "https://openalex.org/W4411113123",
+      "citations": 31,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 9,
+        "2026": 22
+      }
+    },
+    "pyW8ca7W8N0C": {
+      "openalex_id": "W4412509569",
+      "openalex_url": "https://openalex.org/W4412509569",
+      "citations": 8,
+      "counts_by_year": {
+        "2024": 0,
+        "2025": 4,
+        "2026": 4
+      }
+    },
+    "isC4tDSrTZIC": {
+      "openalex_id": "W4402683987",
+      "openalex_url": "https://openalex.org/W4402683987",
+      "citations": 17,
+      "counts_by_year": {
+        "2024": 3,
+        "2025": 6,
+        "2026": 8
+      }
+    }
+  }
+}

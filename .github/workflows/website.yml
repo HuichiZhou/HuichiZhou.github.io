@@ -70,7 +70,7 @@ jobs:
           mkdir -p _site/images
           cp index.html stylesheet.css _site/
           cp -R assets data logs _site/
-          cp images/zhc.jpg _site/images/
+          cp -R images/. _site/images/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v5.0.0
         with:
